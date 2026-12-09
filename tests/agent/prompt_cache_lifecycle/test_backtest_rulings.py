@@ -296,3 +296,12 @@ def test_a_restart_keeps_the_upgrade_of_a_session_on_a_route_clamped_to_5m():
     restored = _bedrock(_Store())
     assert tier.maybe_upgrade_cache_tier(restored, now=time.time() + 10) and restored._cache_ttl == "1h"
 
+
+def test_an_unmarked_miss_is_priced_at_the_input_rate():
+    """An automatic cache's miss re-reads the prefix as plain input: no write surcharge to save."""
+    rates = SimpleNamespace(input_cost_per_million=1.9, output_cost_per_million=16,
+                            cache_read_cost_per_million=0.19, cache_write_cost_per_million=2.4)
+    marked = pcl.evaluate_economics(rates, 100_000, spent_usd=0.19)
+    unmarked = pcl.evaluate_economics(rates, 100_000, spent_usd=0.19, marked=False)
+    assert round(marked.miss_cost, 4) == 0.221 and marked.action == "warm"
+    assert round(unmarked.miss_cost, 4) == 0.171 and unmarked.action == "stop"
