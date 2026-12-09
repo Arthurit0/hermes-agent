@@ -1609,8 +1609,21 @@ button.portal-section-title:hover {
   line-height: 1.2;
 }
 
+/* On a card the name and its count share one line: the name takes its width first and the count or
+   description gets the rest, truncating before the name does. */
 [data-slot='agent-heading'] .portal-agent-text {
-  gap: 0.25rem;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+[data-slot='agent-heading'] .portal-agent-text > :first-child {
+  min-width: 0;
+}
+
+[data-slot='agent-heading'] .portal-agent-subtitle {
+  min-width: 0;
+  flex: 1 1 0;
 }
 
 .portal-agent-name,

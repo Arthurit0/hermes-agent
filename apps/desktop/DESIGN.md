@@ -1274,18 +1274,18 @@ blocks'; an override under a media query (a width class, a coarse pointer) is no
 | `--portal-sidebar-key-font` | `var(--portal-font-signal)` | ″ |  |
 | `--portal-sidebar-key-ink` | `var(--ui-text-tertiary)` | ″ |  |
 | `--portal-sidebar-search-button` | `var(--portal-row-chrome)` | ″ |  |
-| `--portal-sidebar-machine-fill` | `var(--portal-raw-ink-2)` | ″ | An open machine is one card (set 16292:15581): radius 12, light/2, 5px in from the rows on each side, its header 16px over and under its name; its agents 6px inside it. |
+| `--portal-sidebar-machine-fill` | `var(--portal-raw-ink-2)` | ″ | An open machine is one card (set 16292:15581): radius 12, light/2, 5px in from the rows on each side, a 32px header (Figma draws 40; thinned so a crowded list keeps room for its chats); its agents 6px inside it. |
 | `--portal-sidebar-machine-radius` | `12px` | ″ |  |
 | `--portal-sidebar-machine-pad` | `0.3125rem` | ″ |  |
-| `--portal-sidebar-machine-head` | `2.5rem` | ″ |  |
-| `--portal-sidebar-agent-inset` | `0.25rem` | ″ | Agent cards (16292:15592): radius 9, 6px leading pad (12 to the name past the 32px tile), 16px trailing, 12px over and under, a soft drop shadow. The open agent is the brand slab, white .10 / black .40 / blue (#2E2EA8); the others white .10 / black .60 / blue .30 (16292:15630). Both carry the CRT texture at 5% colour-dodge. Light draws both as blue .10 on white .80 under a 1px brand rule, the open one solid brand, the others brand .10 (16292:25188, 16292:25226), the texture at 90%. |
+| `--portal-sidebar-machine-head` | `2rem` | ″ |  |
+| `--portal-sidebar-agent-inset` | `0.25rem` | ″ | Agent cards (16292:15592): radius 9, 6px leading pad, 16px trailing, a soft drop shadow. One 36px line, thinner than Figma's 56px card (32px tile, the count under the name) so the plates stop crowding the chats: a 24px tile, 6px over and under, the count after the name. The open agent is the brand slab, white .10 / black .40 / blue (#2E2EA8); the others white .10 / black .60 / blue .30 (16292:15630). Both carry the CRT texture at 5% colour-dodge. Light draws both as blue .10 on white .80 under a 1px brand rule, the open one solid brand, the others brand .10 (16292:25188, 16292:25226), the texture at 90%. |
 | `--portal-sidebar-agent-radius` | `9px` | ″ |  |
-| `--portal-sidebar-agent-pad-block` | `0.75rem` | ″ |  |
+| `--portal-sidebar-agent-pad-block` | `0.375rem` | ″ |  |
 | `--portal-sidebar-agent-pad-start` | `0.375rem` | ″ | `(max-width: 639.98px)`: `0.5rem`. |
 | `--portal-sidebar-agent-pad-end` | `1rem` | ″ | `(max-width: 639.98px)`: `0.25rem`. |
-| `--portal-sidebar-agent-gap` | `0.75rem` | ″ | `(max-width: 639.98px)`: `0.5rem`. |
+| `--portal-sidebar-agent-gap` | `0.625rem` | ″ | `(max-width: 639.98px)`: `0.5rem`. |
 | `--portal-sidebar-agent-action-gap` | `0.25rem` | ″ | `(max-width: 639.98px)`: `0`. |
-| `--portal-sidebar-agent-avatar` | `2rem` | ″ | `(max-width: 639.98px)`: `1.75rem`. |
+| `--portal-sidebar-agent-avatar` | `1.5rem` | ″ |  |
 | `--portal-sidebar-agent-avatar-radius` | `var(--portal-radius-round)` | ″ |  |
 | `--portal-sidebar-agent-shadow` | `0 1px 4px var(--portal-raw-shadow-20)` | `0 0 transparent` |  |
 | `--portal-sidebar-agent-fill` | `color-mix( in srgb, var(--portal-raw-pure-white) 10%, color-mix(in srgb, var(--portal-raw-black) 60%, color-mix(in srgb, var(--portal-raw-blue) 30%, transparent)) )` | `color-mix( in srgb, var(--portal-raw-blue) 10%, color-mix(in srgb, var(--portal-raw-pure-white) 80%, transparent) )` |  |
